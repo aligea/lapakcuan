@@ -1,0 +1,49 @@
+<?php /* Smarty version Smarty-3.0.8, created on 2016-04-04 14:40:16
+         compiled from "E:\xampp-php5.4\htdocs\lapakcuan/templates/lapakcuan-responsive/payment.tpl" */ ?>
+<?php /*%%SmartyHeaderCode:2178957021a60ad4bd9-58947938%%*/if(!defined('SMARTY_DIR')) exit('no direct access allowed');
+$_smarty_tpl->decodeProperties(array (
+  'file_dependency' => 
+  array (
+    '818e7cc05b682f5f0111a81a536ba995ee0fb9c6' => 
+    array (
+      0 => 'E:\\xampp-php5.4\\htdocs\\lapakcuan/templates/lapakcuan-responsive/payment.tpl',
+      1 => 1459755613,
+      2 => 'file',
+    ),
+  ),
+  'nocache_hash' => '2178957021a60ad4bd9-58947938',
+  'function' => 
+  array (
+  ),
+  'has_nocache_code' => false,
+)); /*/%%SmartyHeaderCode%%*/?>
+<?php $_template = new Smarty_Internal_Template("templates/".($_smarty_tpl->getVariable('path_user')->value)."/common/header.tpl", $_smarty_tpl->smarty, $_smarty_tpl, $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, null, null);
+ echo $_template->getRenderedTemplate(); $_template->rendered_content = null;?><?php unset($_template);?>
+
+
+<section class="container" id="maincontent">
+    <div class="step_shopping">
+        <ol class="breadcrumb">
+          <li><a href="<?php echo $_smarty_tpl->getVariable('baseurl')->value;?>
+/cart/checkout.html">1. View Cart</a></li>
+          <li><a href="#">2. Cek Transaksi</a></li>
+          <li class="active">3. Pembayaran</li>
+          <li><a href="#">4. Selesai</a></li>
+        </ol>
+	</div>
+
+
+  <div class="container" id="status_checkout">
+  <div class="page-header">
+    <h3>Terima kasih, Transaksi sudah di proses.</h3>
+  </div>  
+    <p>
+      Anda telah berhasil melakukan checkout pemesanan dengan pembayaran transfer manual. Kami telah mengirim invoice ke email anda. Agar pesanan Anda dapat diproses oleh penjual segera lakukan pembayaran dan konfirmasi pembayaran.
+    </p>
+  
+  
+  </div>
+
+</section> 
+<?php $_template = new Smarty_Internal_Template("templates/".($_smarty_tpl->getVariable('path_user')->value)."/common/footer.tpl", $_smarty_tpl->smarty, $_smarty_tpl, $_smarty_tpl->cache_id, $_smarty_tpl->compile_id, null, null);
+ echo $_template->getRenderedTemplate(); $_template->rendered_content = null;?><?php unset($_template);?>

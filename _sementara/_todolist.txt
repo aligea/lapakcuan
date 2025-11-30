@@ -1,0 +1,29 @@
+Pengembangan sistem
+- bikin modul wishlist
+- di produk ada sistem dilihat, terjual, dan rating
+- nama produk gak boleh ada tanda koma
+- bikin class manajemen security
+
+
+kira2 yang mau dikerjakan :
+- saat liat detail produk update tb_produk item dilihat + 1
+- sistem wishlist sama sperti add to cart (masuk ke session, fetch pas pertama x login)
+- pas login, simpan parameter untuk dieksekusi. hasil nya nnt langsung ke halaman eksekusi, misal add wishlist dan checkout.
+- muncul pesan error, jika melebihi limit wishlist. setelah hasil eksekusi add wishlist.
+- pas detail produk, tampilkan review/rating nya
+- kalo belum login gak bisa kasi review rating.
+- pas klik add to wishlist 
+- di modul page tambah kolom keterangan, muncul di view dan bisa di filter.
+
+
+- limit transaksi order di bikin dinamis.
+- di backend tampilin list order yg uda expired, biar si admin website ubah status transaksi jadi batal.
+
+- update sistem transaksi cart nya, sesuaikan dengan sistem doku.(standarisasinya)
+
+//-- untuk bagian doku yang mau dikerjain :
+update di modul cart :
+- verify
+- notify
+- redirect	= untuk jika transaksi di doku udah selesai
+- cancel

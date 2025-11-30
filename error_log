@@ -1,0 +1,2 @@
+[18-Mar-2016 19:13:04 Asia/Jakarta] PHP Fatal error:  Out of memory (allocated 524288) (tried to allocate 3072 bytes) in /home/izywebhost/public_html/demo-lapakcuan/libraries/class/izyredbean.php on line 1790
+[22-Mar-2016 14:37:24 Asia/Jakarta] PHP Parse error:  syntax error, unexpected ''n' (T_ENCAPSED_AND_WHITESPACE) in /home/izywebhost/public_html/demo-lapakcuan/modules/controllers/CustomerCtrl.php on line 266

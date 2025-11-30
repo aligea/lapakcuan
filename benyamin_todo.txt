@@ -1,0 +1,79 @@
+- di modul page tambah kolom keterangan, muncul di view dan bisa di filter. [done]
+- redirect checkout [done]
+- social button [done]
+- limit transaksi order di bikin dinamis. (pengurangan stock ketika checkout) [done]
+- di produk ada sistem dilihat, terjual, dan rating [done]
+- bikin class manajemen security 
+http://mjs/lapakcuan/cart/checkout.html (error tpl) [done]
+- kalo udah login ngga bisa login lagi [done]
+
+
+
+file yang diubah[2016-03-30]
+=============================================
+- super -> module page (semua)
+- common/footer.tpl , asset/img/social/*.png
+- 
+
+file yang diubah[2016-03-31]
+=============================================
+- agen-registration.tpl
+- agen-edit.tpl
+- cart_controller.php
+- customer_controller.php
+- AppRouters.php
+- signin.tpl
+- header.tpl
+- login_warning.tpl
+- super -> transaction_ctrl.php
+- lapakcuan/modules/model/product.php
+
+file yang diubah[2016-04-01]
+=============================================
+- pageCtrl.php
+- model->page.php
+
+[Tambahan]
+ frontend lapakcuan form pendaftaran agen  (2016-03-31):
+- layout form pendaftaran agen kurang rapi, bagian kanan dan kiri harus rapi. kira2 jumlah item nya sama, kalo ada 2 bagian gitu tombol submit nya ada di bagian kanan.
+- pastikan validasi bisa jalan, dan masuk ke database.
+- hapus input kecematan, kelurahan, password, confirm password.
+- tambah biar bisa input / upload ktp,  rekening bank.
+
+backend super : 
+- sesuaikan di backend super agar si webmaster bisa lihat hasil upload ktp dan rekening bank.
+
+file yang diubah[2016-04-05]
+=============================================
+izystoreGOLD
+nambah api public izystoregold/api
+
+
+[Tambahan]
+- Perbaiki biaya  pengiriman. 
+- wishlist, page, backend
+- perbaiki add products : qty, reset form additional image
+- rating, penambahan rating di product
+- banner url dan rapikan tampilan col-md nya
+
+
+===========================================
+ modul agen.
+- tgldaftar harus masuk db.[solve]
+- ada fitur aktif / non aktif agen.[solve]
+- hapus input text kecamatan & kelurahan.[solve]
+- rapikan susunan form. kalo bisa bagian kanan kiri agak2 stabil jumlah input text nya.[solve]
+- sesuaikan lagi di modul edit agen, di revisi.[solve]
+- sesuaikan lagi view-agen di super. [solve]
+
+di admin-agen.
+- susaikan aja mana inputan yg di bolehin di ubah. [solve]
+- pastikan semua informasi toko/agen keliatan juga. [solve]
+
+
+========================
+- disediakan oleh di detail produk kasi link. [solve]
+- banner di front end.[solve]
+- tambah instagram di all setting [solve] => yang ditambahkan di supper setting sama tpl footer 
+- halaman vendor [done]
+- ubah bahasa. [solve] bagian menu
